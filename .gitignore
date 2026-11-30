@@ -9,3 +9,5 @@ inst/doc
 
 /.quarto/
 **/*.quarto_ipynb
+
+NWERN_HAFB_TEST/*
